@@ -360,9 +360,9 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ## ✉️ Contact Information
 
 **Priyanshu Pandey**
-*   **Email:** [priyanshupandey@example.com](mailto:priyanshupandey@example.com)
-*   **LinkedIn:** [linkedin.com/in/priyanshupandey](https://linkedin.com)
-*   **Portfolio:** [priyanshupandey.dev](https://google.com)
+*   **Email:** [priyanshupandey652005@gmail.com](mailto:priyanshupandey652005@gmail.com)
+*   **LinkedIn:** [linkedin.com/in/priyanshu-pandey-cse/](https://https://www.linkedin.com/in/priyanshu-pandey-cse/)
+*   **Portfolio:** [personal-portfolio-lyart-beta-11.vercel.app/](https://personal-portfolio-lyart-beta-11.vercel.app/)
 *   **Project Link:** [https://github.com/PriyanshuPandey21/InsightView-ai-investment-research-agent-](https://github.com/PriyanshuPandey21/InsightView-ai-investment-research-agent-)
 
 ---
