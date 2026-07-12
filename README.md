@@ -20,13 +20,14 @@ An advanced, state-of-the-art AI-powered Investment Research Agent that compiles
 6. [📂 Folder Structure](#-folder-structure)
 7. [⚙️ Installation & Setup](#%EF%B8%8F-installation--setup)
 8. [🔌 Environment Configurations](#-environment-configurations)
-9. [📈 Multi-Node Workflow details](#-multi-node-workflow-details)
-10. [🔮 Future Roadmap](#-future-roadmap)
-11. [⚡ Performance & Security Enhancements](#-performance--security-enhancements)
-12. [🧠 Lessons Learned & Engineering Challenges](#-lessons-learned--engineering-challenges)
-13. [🤝 Contributing](#-contributing)
-14. [📜 License](#-license)
-15. [✉️ Contact Information](#%EF%B8%8F-contact-information)
+9. [🚀 Deployment (Vercel & Render)](#-deployment-vercel--render)
+10. [📈 Multi-Node Workflow details](#-multi-node-workflow-details)
+11. [🔮 Future Roadmap](#-future-roadmap)
+12. [⚡ Performance & Security Enhancements](#-performance--security-enhancements)
+13. [🧠 Lessons Learned & Engineering Challenges](#-lessons-learned--engineering-challenges)
+14. [🤝 Contributing](#-contributing)
+15. [📜 License](#-license)
+16. [✉️ Contact Information](#%EF%B8%8F-contact-information)
 
 ---
 
@@ -262,6 +263,16 @@ MONGO_URI=mongodb://localhost:27017/insightview
 ```env
 VITE_API_BASE_URL=http://localhost:5001
 ```
+
+---
+
+## 🚀 Deployment (Vercel & Render)
+
+This project contains production-ready configurations for cloud deployment:
+* **Frontend (React)**: Configured for **Vercel** with client-side SPA routing rules (`client/vercel.json`).
+* **Backend (Node.js/Express)**: Configured for **Render** via a Blueprint specification (`render.yaml`).
+
+For step-by-step instructions on deploying the frontend and backend, managing environment variables, and verification steps, refer to our detailed **[Deployment Guide](DEPLOYMENT_GUIDE.md)**.
 
 ---
 
