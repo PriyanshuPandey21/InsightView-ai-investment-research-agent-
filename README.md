@@ -57,7 +57,7 @@ It features an interactive dashboard styled with modern glassmorphism, responsiv
 ## 💻 Interactive Demo & Screenshots
 
 ### Live Demo Link
-🔗 [View Live Deployment (Placeholder)](https://github.com/PriyanshuPandey21/InsightView-ai-investment-research-agent-)
+🔗 [View Live Deployment (Placeholder)](https://insight-view-ai-investment-research.vercel.app/)
 
 ### UI Previews & Visuals
 
